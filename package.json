@@ -64,7 +64,7 @@
   "dependencies": {
     "electron-db": "^0.15.7",
     "path": "^0.12.7",
-    "read-excel-file": "^5.5.1"
+    "read-excel-file": "^5.8.8"
   },
   "devDependencies": {
     "electron": "^43.5.0",
